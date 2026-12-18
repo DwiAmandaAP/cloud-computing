@@ -1,0 +1,6 @@
+Tanggal: 2026-12-09T20:01:13
+Backend: wsl2
+Windows: Microsoft Windows 11 Pro 10.0.26300
+Docker Server: 29.5.3
+NCPU;MemTotal: 4;6214496256
+Kernel VM: 6.18.33.1-microsoft-standard-WSL2
